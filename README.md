@@ -1,5 +1,5 @@
 # SuperCoolProject
 
-Guys im having second thoughts, this might not be as cool as I thought.
+I am a wombat, you are a wombat, we are all wombats.
 
-Mark Fuller
+Josh Fulton
